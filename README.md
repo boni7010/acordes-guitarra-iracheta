@@ -24,8 +24,8 @@ Abre cualquier canción de tu computadora, de tu celular o buscada en YouTube, y
 
 ## Descarga gratuita (versión 1.0.4)
 
-- **Windows 10 y 11 (64 bits):** [Descargar instalador gratuito](https://github.com/boni7010/acordes-guitarra-iracheta/releases/latest/download/Instalar-Acordes-guitarra-Iracheta-1.0.4.exe)
-- **Android 7 o superior:** [Descargar archivo APK gratuito](https://github.com/boni7010/acordes-guitarra-iracheta/releases/latest/download/Acordes-guitarra-Iracheta-1.0.4-Android.apk)
+- **Windows 10 y 11 (64 bits):** [Descargar instalador gratuito](https://github.com/boni7010/acordes-guitarra-iracheta/releases/latest/download/Instalar.Acordes.guitarra.Iracheta.1.0.4.exe)
+- **Android 7 o superior:** [Descargar archivo APK gratuito](https://github.com/boni7010/acordes-guitarra-iracheta/releases/latest/download/Acordes.guitarra.Iracheta.1.0.4.Android.apk)
 - **Manual ilustrado paso a paso (PDF):** [Ver o descargar Manual PDF](https://boni7010.github.io/acordes-guitarra-iracheta/manual/Manual-Acordes-guitarra-Iracheta-1.0.4.pdf)
 
 ## Contacto
